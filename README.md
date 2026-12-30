@@ -11,13 +11,16 @@ the Sofa" di [make.fun](https://make.fun). Referral: https://make.fun/r/278yhctv
 
 ## Konsep
 
-Kontras komiknya dibangun dari dua cerita yang bertabrakan dalam satu
-bingkai persegi: wajah kucing yang sok polos dan tegak seperti saksi di
-bawah sumpah, melawan bukti yang tidak bisa dibantah di sofa sebelahnya —
-bekas cakaran, lekukan berbentuk kucing, bulu beterbangan, dan bantal
-yang terjungkal. Komposisinya dibuat terbaca seketika bahkan di ukuran
-thumbnail: subjek besar, siluet jelas, detail keseharian yang spesifik,
-tanpa teks, tanpa kolase, tanpa panel sebelum-sesudah.
+Gaya visualnya cetak risograph datar dengan tekstur grain dan palet
+terbatas: kucing hitam siluet besar di depan sofa merah, latar krem
+polos. Kontras komiknya dibangun dari dua cerita yang bertabrakan dalam
+satu bingkai persegi: wajah kucing yang sok polos dengan mata melirik
+menyamping, melawan bukti yang tidak bisa dibantah di sofa sebelahnya —
+sobekan cakar, isian putih meledak, lekukan berbentuk kucing, bulu hitam
+beterbangan, dan bantal yang terjungkal. Komposisinya dibuat terbaca
+seketika bahkan di ukuran thumbnail: subjek besar, siluet hitam tegas
+melawan merah, detail keseharian yang spesifik, tanpa teks, tanpa
+kolase, tanpa panel sebelum-sesudah.
 
 ## Cara kerja
 
